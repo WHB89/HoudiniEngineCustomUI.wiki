@@ -45,12 +45,17 @@ Use this custom UI for a better experience while using Houdini Engine inside Uni
 Use prefixes to generate special inputs for certain parameters.
 
 Material prefix(for material strings):	unityMat_
+
 String as object(for unity instance strings):       unityInstance_
+
 HDA prefix prefix(for inputs which needs to be HDA inputs):	hdaInput_	
+
 HoudiniOnly prefix(for parameters which are useless in unity ):	houdiniOnly_
+
 Ramp prefix(for ramps):    	ramp_
+
 
 You can change the prefixes in HoudiniEngineCustomUI_Main.uxm
 
-## Please report bugs and give feedback for improvements!!
+### ## Please report bugs and give feedback for improvements!!
 
