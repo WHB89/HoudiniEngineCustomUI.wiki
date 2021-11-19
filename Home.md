@@ -3,7 +3,7 @@ Welcome to the HoudiniEngineCustomUI wiki!
 Use this custom UI for a better experience while using Houdini Engine inside Unity
 
 ## How-to
-1. Download and place the folder inside the "Editor" folder
+1. Download and place the folder("HoudiniEngineCustomUI") inside the "Editor" folder
 2. Find it under the window panel
 3. Drag your asset into "Asset input"
 
