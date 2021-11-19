@@ -34,7 +34,7 @@ Use this custom UI for a better experience while using Houdini Engine inside Uni
 - Material
 - Menu
 - Multiparms
-- Ramps
+- Float-ramps
 - Separator
 - String
 - Texture input
