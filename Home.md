@@ -17,7 +17,7 @@ Use this custom UI for a better experience while using Houdini Engine inside Uni
 ## Known limitations
 - You need to use an object merge as main input. The regular input dont work because of lack of accessibility!
 - Only one folder inside multiparm-lists
-- No tool tips functionality implemented yet
+- No tool tip functionality implemented yet
 
 
 ## Supported data types
