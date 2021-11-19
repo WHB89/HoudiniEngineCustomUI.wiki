@@ -37,7 +37,6 @@ Use this custom UI for a better experience while using Houdini Engine inside Uni
 - Ramps
 - Separator
 - String
-- String as Object input
 - Texture input
 - Toggle
 
