@@ -53,3 +53,5 @@ Ramp prefix(for ramps):    	ramp_
 
 You can change the prefixes in HoudiniEngineCustomUI_Main.uxm
 
+## Please report bugs and give feedback for improvements!!
+
