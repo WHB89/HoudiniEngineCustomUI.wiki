@@ -2,7 +2,7 @@ Welcome to the HoudiniEngineCustomUI wiki!
 
 Use this custom UI for a better experience while using Houdini Engine inside Unity
 
-Short overview: https://youtu.be/vzpLErLZpbo 
+Short overview: https://www.youtube.com/watch?v=uwclZq7VzcQ
 
 ## How-to
 1. Download and place the folder("HoudiniEngineCustomUI") inside the "Editor" folder
